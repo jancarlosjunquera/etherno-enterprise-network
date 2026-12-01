@@ -1,5 +1,8 @@
 
 # ETHERNO — Enterprise Network Infrastructure
+## Network Topology
+
+![ETHERNO Enterprise Network](network-topology.png)
 
 ## Project Overview
 
